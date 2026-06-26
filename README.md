@@ -78,3 +78,5 @@ python detection.py
 
 Avinash B
 
+"# smart-attendance-system" 
+"# smart-attendance-system" 
